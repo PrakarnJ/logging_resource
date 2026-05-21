@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Editors / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local Claude Code state
+.claude/
+
+# Local sampler output (in case anyone runs the script from inside the repo)
+sampler.log
+resource_usage.csv
